@@ -71,7 +71,7 @@ jobs:
           fi
           npx playwright test --grep "@$tag" --project="$browser" $mode_flag --reporter=dot --output=test-results
         env:
-          CI: "1" #CI represents the no.of workers to be used for parallel execution. By default, it is set to 1. You can change it as per your requirement.
+          CI: "2" #CI represents the no.of workers to be used for parallel execution. By default, it is set to 1. You can change it as per your requirement.
 
       - name: 📊 Upload Playwright HTML Report
         if: always()
